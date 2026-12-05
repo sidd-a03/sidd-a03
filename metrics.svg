@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-label="sidd-a03: 751 commits in the last year, 42 pull requests, 33 public repositories, 0-day streak">
+<style>
+  .head{font:600 12px ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;fill:#10B981}
+  .meta{font:500 10.5px ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;fill:#5B6660}
+  .lbl{font:600 11px ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;letter-spacing:.16em;fill:#9CA3AF}
+  .sub{font:400 12.5px "Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;fill:#5B6660}
+  .leg{font:500 11.5px ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;fill:#9CA3AF}
+  .up{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+  .fade{opacity:0;animation:fade .8s ease both}
+  .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow .7s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes fade{to{opacity:1}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){.up,.fade{animation:none;opacity:1}.grow{animation:none;transform:none}}
+</style>
+<defs>
+  <radialGradient id="bg" cx="30%" cy="30%" r="90%"><stop offset="0" stop-color="#0A0F0D"/><stop offset="1" stop-color="#060908"/></radialGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#10B981" stroke-opacity=".05"/></pattern>
+  <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+    <rect width="6" height="6" fill="#0B1210"/>
+    <path d="M3 .9 5.4 5.3H.6Z" fill="#DCE6E1"/><path d="M3 .9 5.4 5.3H3Z" fill="#5F7069"/>
+  </pattern>
+  <clipPath id="card"><rect width="960" height="286" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="960" height="286" fill="url(#bg)"/>
+  <rect width="960" height="286" fill="url(#grid)"/>
+  <g class="fade">
+    <text x="32" y="40" class="head">~/metrics</text>
+    <text x="928" y="40" class="meta" text-anchor="end">on github since 2024 · synced 5 Dec 2026</text>
+  </g>
+  <g class="up" style="animation-delay:0.15s">
+  <path d="M 37.3  103.4Q 33.5  103.4  33.5  98.5V 92.0H 65.6V 99.3L 53.8  134.4Q 53.1  136.4  52.2  137.3Q 51.4  138.1  50.0  138.1Q 48.5  138.1  47.4  137.0Q 46.2  135.9  46.2  134.5Q 46.2  133.5  46.7  132.0L 57.8  99.4H 41.0Q 40.6  103.4  37.3  103.4ZM 108.4  95.7Q 108.4  99.4  103.6  99.4H 88.6V 107.9Q 92.8  106.6  95.9  106.6Q 102.7  106.6  107.1  111.3Q 111.5  115.9  111.5  123.1Q 111.5  125.1  111.1  127.1Q 110.7  129.1  109.5  131.4Q 108.3  133.6  106.3  135.3Q 104.4  136.9  100.9  138.0Q 97.5  139.1  93.0  139.1Q 86.3  139.1  81.8  137.0Q 77.3  134.9  77.3  131.8Q 77.3  130.3  78.4  129.2Q 79.5  128.2  81.0  128.2Q 81.9  128.2  82.8  128.7Q 83.6  129.3  84.4  129.9Q 85.2  130.6  87.4  131.2Q 89.6  131.7  92.9  131.7Q 98.7  131.7  101.4  129.6Q 104.1  127.5  104.1  123.1Q 104.1  119.1  101.9  116.5Q 99.6  114.0  95.9  114.0Q 92.8  114.0  89.1  115.6Q 85.4  117.1  84.9  117.1Q 83.3  117.1  82.2  115.9Q 81.2  114.8  81.2  113.0V 92.0H 103.6Q 105.9  92.0  107.2  92.7Q 108.4  93.5  108.4  95.7ZM 122.9  134.3Q 122.9  132.2  124.2  131.4Q 125.5  130.6  127.8  130.6H 135.3V 98.9L 129.2  103.2Q 128.1  104.2  126.2  104.2Q 124.9  104.2  124.0  103.4Q 123.1  102.6  123.1  101.2Q 123.1  100.0  123.6  99.3Q 124.1  98.5  125.4  97.6L 135.4  90.8H 142.7V 130.6H 150.2Q 155.1  130.6  155.1  134.3Q 155.1  138.0  150.2  138.0H 127.8Q 122.9  138.0  122.9  134.3Z" fill="url(#grain)" stroke="#B8C6C0" stroke-width="1.2" stroke-opacity=".7" paint-order="stroke"/>
+  <text x="32" y="172" class="lbl">COMMITS</text>
+  <text x="32" y="192" class="sub">in the last 12 months</text>
+</g><line x1="256.0" x2="256.0" y1="76" y2="196" stroke="#1C2622" class="fade" style="animation-delay:0.27s"/><g class="up" style="animation-delay:0.27s">
+  <path d="M 300.9  130.6H 303.7V 127.8H 283.6V 121.6L 301.4  92.0H 311.1V 120.4Q 315.6  120.4  315.6  124.1Q 315.6  127.6  311.1  127.8V 130.6Q 315.6  130.6  315.6  134.3Q 315.6  138.0  310.6  138.0H 300.9Q 296.0  138.0  296.0  134.3Q 296.0  130.6  300.9  130.6ZM 303.7  120.4V 102.5L 292.6  120.4ZM 359.6  105.1Q 359.6  108.4  358.3  110.8Q 356.9  113.2  352.8  117.2Q 348.7  121.1  337.7  130.6H 352.6Q 352.9  126.6  356.3  126.6Q 360.0  126.6  360.0  131.5V 138.0H 326.4V 130.2Q 327.8  129.0  331.5  126.1Q 335.1  123.1  336.8  121.7Q 338.5  120.3  341.4  117.8Q 344.4  115.2  345.9  113.7Q 347.3  112.2  349.1  110.4Q 350.8  108.5  351.5  107.2Q 352.2  105.9  352.2  104.8Q 352.2  102.0  349.8  100.1Q 347.3  98.2  343.7  98.2Q 341.0  98.2  339.2  99.1Q 337.3  100.0  336.6  101.2Q 335.9  102.5  335.3  103.7Q 334.8  105.0  333.9  105.9Q 333.0  106.8  331.6  106.8Q 330.1  106.8  329.0  105.7Q 327.9  104.6  327.9  103.2Q 327.9  98.9  332.5  94.9Q 337.1  90.8  343.9  90.8Q 350.6  90.8  355.1  94.9Q 359.6  99.0  359.6  105.1Z" fill="url(#grain)" stroke="#B8C6C0" stroke-width="1.2" stroke-opacity=".7" paint-order="stroke"/>
+  <text x="282" y="172" class="lbl">PULL REQUESTS</text>
+  <text x="282" y="192" class="sub">opened, all time</text>
+</g><line x1="480.0" x2="480.0" y1="76" y2="196" stroke="#1C2622" class="fade" style="animation-delay:0.39s"/><g class="up" style="animation-delay:0.39s">
+  <path d="M 521.8  131.7Q 533.7  131.7  533.7  124.5Q 533.7  121.2  530.8  119.1Q 527.8  117.1  522.4  116.8Q 518.6  116.5  518.6  113.4Q 518.6  111.7  519.6  110.7Q 520.7  109.7  522.4  109.7H 525.4Q 528.1  109.7  530.1  107.9Q 532.1  106.2  532.1  103.8Q 532.1  101.2  529.9  99.7Q 527.7  98.2  523.8  98.2Q 520.9  98.2  519.0  98.9Q 517.1  99.6  516.4  100.4Q 515.8  101.3  514.8  102.0Q 513.9  102.7  512.7  102.7Q 511.2  102.7  510.1  101.6Q 509.0  100.5  509.0  99.0Q 509.0  95.8  513.7  93.3Q 518.4  90.8  524.3  90.8Q 531.0  90.8  535.3  94.5Q 539.5  98.2  539.5  103.7Q 539.5  106.7  538.0  109.0Q 536.4  111.2  532.8  113.4Q 541.1  117.4  541.1  124.5Q 541.1  127.2  540.3  129.6Q 539.4  131.9  537.4  134.2Q 535.4  136.4  531.4  137.8Q 527.5  139.1  522.1  139.1Q 515.2  139.1  511.1  137.4Q 506.9  135.6  506.9  132.8Q 506.9  131.3  508.0  130.2Q 509.0  129.1  510.6  129.1Q 511.3  129.1  512.1  129.5Q 512.9  129.9  513.6  130.4Q 514.4  130.9  516.5  131.3Q 518.6  131.7  521.8  131.7ZM 566.2  131.7Q 578.1  131.7  578.1  124.5Q 578.1  121.2  575.2  119.1Q 572.2  117.1  566.8  116.8Q 563.0  116.5  563.0  113.4Q 563.0  111.7  564.0  110.7Q 565.1  109.7  566.8  109.7H 569.8Q 572.5  109.7  574.5  107.9Q 576.5  106.2  576.5  103.8Q 576.5  101.2  574.3  99.7Q 572.1  98.2  568.2  98.2Q 565.3  98.2  563.4  98.9Q 561.5  99.6  560.8  100.4Q 560.2  101.3  559.2  102.0Q 558.3  102.7  557.1  102.7Q 555.6  102.7  554.5  101.6Q 553.4  100.5  553.4  99.0Q 553.4  95.8  558.1  93.3Q 562.8  90.8  568.7  90.8Q 575.4  90.8  579.7  94.5Q 583.9  98.2  583.9  103.7Q 583.9  106.7  582.4  109.0Q 580.8  111.2  577.2  113.4Q 585.5  117.4  585.5  124.5Q 585.5  127.2  584.7  129.6Q 583.8  131.9  581.8  134.2Q 579.8  136.4  575.8  137.8Q 571.9  139.1  566.5  139.1Q 559.6  139.1  555.5  137.4Q 551.3  135.6  551.3  132.8Q 551.3  131.3  552.4  130.2Q 553.4  129.1  555.0  129.1Q 555.7  129.1  556.5  129.5Q 557.3  129.9  558.0  130.4Q 558.8  130.9  560.9  131.3Q 563.0  131.7  566.2  131.7Z" fill="url(#grain)" stroke="#B8C6C0" stroke-width="1.2" stroke-opacity=".7" paint-order="stroke"/>
+  <text x="506" y="172" class="lbl">PUBLIC REPOS</text>
+  <text x="506" y="192" class="sub">0 stars · 3 followers</text>
+</g><line x1="704.0" x2="704.0" y1="76" y2="196" stroke="#1C2622" class="fade" style="animation-delay:0.51s"/><g class="up" style="animation-delay:0.51s">
+  <path d="M 748.2  90.8Q 756.0  90.8  760.2  96.8Q 764.3  102.8  764.3  111.4V 118.5Q 764.3  124.0  762.6  128.6Q 760.9  133.1  757.2  136.1Q 753.5  139.1  748.2  139.1Q 740.4  139.1  736.2  133.1Q 732.1  127.1  732.1  118.5V 111.4Q 732.1  105.9  733.8  101.3Q 735.5  96.8  739.2  93.8Q 742.9  90.8  748.2  90.8ZM 739.5  110.9V 119.0Q 739.5  124.8  741.9  128.2Q 744.3  131.7  748.2  131.7Q 752.1  131.7  754.5  128.2Q 756.9  124.8  756.9  119.0V 110.9Q 756.9  105.1  754.5  101.7Q 752.1  98.2  748.2  98.2Q 744.3  98.2  741.9  101.7Q 739.5  105.1  739.5  110.9Z" fill="url(#grain)" stroke="#B8C6C0" stroke-width="1.2" stroke-opacity=".7" paint-order="stroke"/>
+  <text x="730" y="172" class="lbl" style="fill:#D4A24C">DAY STREAK</text>
+  <text x="730" y="192" class="sub">longest this year: 199</text>
+</g>
+  <rect x="32.0" y="228" width="632.7" height="6" rx="1.5" fill="#10B981" class="grow" style="animation-delay:0.70s"/><rect x="667.7" y="228" width="105.9" height="6" rx="1.5" fill="#D4A24C" class="grow" style="animation-delay:0.80s"/><rect x="776.7" y="228" width="66.1" height="6" rx="1.5" fill="#6EE7B7" class="grow" style="animation-delay:0.90s"/><rect x="845.8" y="228" width="41.8" height="6" rx="1.5" fill="#94A3B8" class="grow" style="animation-delay:1.00s"/><rect x="890.6" y="228" width="20.8" height="6" rx="1.5" fill="#A3B18A" class="grow" style="animation-delay:1.10s"/><rect x="914.4" y="228" width="13.6" height="6" rx="1.5" fill="#3F4B46" class="grow" style="animation-delay:1.20s"/>
+  <g class="fade" style="animation-delay:0.90s"><rect x="32.0" y="252" width="7" height="7" rx="1.5" fill="#10B981"/><text x="45.0" y="259" class="leg">TypeScript <tspan fill="#5B6660">71.8%</tspan></text></g><g class="fade" style="animation-delay:1.00s"><rect x="179.0" y="252" width="7" height="7" rx="1.5" fill="#D4A24C"/><text x="192.0" y="259" class="leg">JavaScript <tspan fill="#5B6660">12.0%</tspan></text></g><g class="fade" style="animation-delay:1.10s"><rect x="326.0" y="252" width="7" height="7" rx="1.5" fill="#6EE7B7"/><text x="339.0" y="259" class="leg">CSS <tspan fill="#5B6660">7.5%</tspan></text></g><g class="fade" style="animation-delay:1.20s"><rect x="417.0" y="252" width="7" height="7" rx="1.5" fill="#94A3B8"/><text x="430.0" y="259" class="leg">C++ <tspan fill="#5B6660">4.7%</tspan></text></g><g class="fade" style="animation-delay:1.30s"><rect x="508.0" y="252" width="7" height="7" rx="1.5" fill="#A3B18A"/><text x="521.0" y="259" class="leg">HTML <tspan fill="#5B6660">2.4%</tspan></text></g><g class="fade" style="animation-delay:1.40s"><rect x="606.0" y="252" width="7" height="7" rx="1.5" fill="#3F4B46"/><text x="619.0" y="259" class="leg">Other <tspan fill="#5B6660">1.5%</tspan></text></g>
+</g>
+<rect x=".5" y=".5" width="959" height="285" rx="14" fill="none" stroke="#16201C"/>
+</svg>
